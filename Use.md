@@ -1,0 +1,1 @@
+`wget -O install https://xxxx.com/install && bash install your_os_key`
